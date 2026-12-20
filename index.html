@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>இனைய மலர் | INAIYA MALAR</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fff8f2;color:#333}
+header{background:#861747;color:white;text-align:center;padding:25px 12px}
+header h1{font-size:32px;margin:5px}
+header p{margin:8px}
+nav{background:#5c1030;padding:13px;text-align:center}
+nav a{color:white;text-decoration:none;margin:8px;font-weight:bold}
+.hero{text-align:center;padding:55px 15px;background:linear-gradient(135deg,#ffe1e9,#fff1d6)}
+.hero h2{color:#861747;font-size:27px}
+button{background:#a51c54;color:white;border:0;padding:12px 20px;border-radius:7px;font-size:16px;cursor:pointer}
+section{padding:25px 15px;max-width:900px;margin:auto}
+h2{color:#861747;text-align:center}
+.card{background:white;padding:20px;margin:15px 0;border-radius:12px;box-shadow:0 2px 10px #ddd}
+input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px;font-size:16px}
+footer{background:#5c1030;color:white;text-align:center;padding:22px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌸 இனைய மலர் 🌸</h1>
+<h2 style="color:white">INAIYA MALAR MATRIMONY</h2>
+<p>இல்லற வாழ்வின் இனிய தொடக்கம்</p>
+<p>தமிழ்நாடு முழுவதும் திருமண தகவல் மையம்</p>
+</header>
+
+<nav>
+<a href="#home">முகப்பு</a>
+<a href="#about">எங்களைப் பற்றி</a>
+<a href="#register">பதிவு</a>
+<a href="#contact">தொடர்பு</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>உங்கள் வாழ்க்கைத் துணையைத் தேடுங்கள்!</h2>
+<p>அனைத்து சமூகத்தினருக்கும் ஒரே நம்பகமான திருமண தகவல் மையம்.</p>
+<p>தமிழ் | English</p>
+<a href="#register"><button>இலவசமாகப் பதிவு செய்யுங்கள்</button></a>
+</div>
+
+<section id="about">
+<h2>எங்களைப் பற்றி</h2>
+<div class="card">
+<p>இனைய மலர் திருமண தகவல் மையம், தமிழ்நாடு முழுவதும் அனைத்து சமூகத்தினருக்கும் திருமண வரன் தேடுவதற்கான ஒரு தளமாகும்.</p>
+<p>உங்கள் குடும்பத்தின் விருப்பத்திற்கேற்ப வாழ்க்கைத் துணையைத் தேர்வு செய்ய உதவுவதே எங்கள் நோக்கம்.</p>
+</div>
+</section>
+
+<section>
+<h2>எங்களின் சேவைகள்</h2>
+<div class="card">
+<h3>🌸 இலவச உறுப்பினர் பதிவு</h3>
+<p>அடிப்படை விவரங்களுடன் இலவசமாகப் பதிவு செய்யலாம்.</p>
+</div>
+<div class="card">
+<h3>🌸 பிரீமியம் உறுப்பினர்</h3>
+<p>கட்டண உறுப்பினர்களுக்குக் கூடுதல் வரன் தேடல் மற்றும் தொடர்பு வசதிகள்.</p>
+</div>
+<div class="card">
+<h3>🌸 அனைத்து சமூகத்தினரும்</h3>
+<p>தமிழ்நாடு முழுவதும் அனைத்து சமூகத்தினருக்கும் வரவேற்பு.</p>
+</div>
+</section>
+
+<section id="register">
+<h2>திருமணப் பதிவு</h2>
+<div class="card">
+<form onsubmit="alert('நன்றி! இது மாதிரி பதிவு மட்டுமே. நிர்வாகத் தொடர்பு வசதி விரைவில் இணைக்கப்படும்.');return false;">
+<label>பெயர்</label>
+<input type="text" placeholder="உங்கள் பெயர்" required>
+
+<label>பாலினம்</label>
+<select required>
+<option value="">தேர்வு செய்யவும்</option>
+<option>ஆண்</option>
+<option>பெண்</option>
+</select>
+
+<label>வயது</label>
+<input type="number" placeholder="வயது" min="18" required>
+
+<label>மதம்</label>
+<select>
+<option>தேர்வு செய்யவும்</option>
+<option>இந்து</option>
+<option>கிறிஸ்தவர்</option>
+<option>முஸ்லிம்</option>
+<option>மற்றவை</option>
+</select>
+
+<label>சமூகம்</label>
+<input type="text" placeholder="சமூகம்">
+
+<label>மாவட்டம்</label>
+<input type="text" placeholder="மாவட்டம்">
+
+<label>கல்வித்தகுதி</label>
+<input type="text" placeholder="கல்வி">
+
+<label>தொழில்</label>
+<input type="text" placeholder="தொழில்">
+
+<label>தொடர்பு எண்</label>
+<input type="tel" placeholder="தொலைபேசி எண்" required>
+
+<button type="submit">பதிவு செய்யவும்</button>
+</form>
+</div>
+<p style="text-align:center;color:#a51c54">குறிப்பு: இது ஆரம்பகட்ட மாதிரி பதிவு மட்டுமே. விவரங்கள் இணையத்தில் சேமிக்கப்படாது.</p>
+</section>
+
+<section id="contact">
+<h2>தொடர்புக்கு</h2>
+<div class="card" style="text-align:center">
+<p>🌸 INAIYA MALAR MATRIMONY 🌸</p>
+<p>தமிழ்நாடு முழுவதும் சேவை</p>
+<p>தொலைபேசி: விரைவில் அறிவிக்கப்படும்</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 INAIYA MALAR MATRIMONY</p>
+<p>இல்லற வாழ்வின் இனிய தொடக்கம்</p>
+</footer>
+
+</body>
+</html>
