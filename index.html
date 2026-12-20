@@ -1,135 +1,76 @@
-
 <!DOCTYPE html>
 <html lang="ta">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>இனைய மலர் | INAIYA MALAR</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="தமிழ்நாடு முழுவதும் அனைத்து சமூகத்தினருக்குமான திருமண தகவல் மையம்.">
+<title>இணைமலர் | திருமண தகவல் மையம்</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#fff8f2;color:#333}
-header{background:#861747;color:white;text-align:center;padding:25px 12px}
-header h1{font-size:32px;margin:5px}
-header p{margin:8px}
-nav{background:#5c1030;padding:13px;text-align:center}
-nav a{color:white;text-decoration:none;margin:8px;font-weight:bold}
-.hero{text-align:center;padding:55px 15px;background:linear-gradient(135deg,#ffe1e9,#fff1d6)}
-.hero h2{color:#861747;font-size:27px}
-button{background:#a51c54;color:white;border:0;padding:12px 20px;border-radius:7px;font-size:16px;cursor:pointer}
-section{padding:25px 15px;max-width:900px;margin:auto}
-h2{color:#861747;text-align:center}
-.card{background:white;padding:20px;margin:15px 0;border-radius:12px;box-shadow:0 2px 10px #ddd}
-input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:6px;font-size:16px}
-footer{background:#5c1030;color:white;text-align:center;padding:22px}
+:root{--wine:#7c2348;--gold:#d5a64a;--cream:#fffaf3;--ink:#30252a;--muted:#756a70}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Tamil",Arial,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--cream);border-bottom:1px solid #f0e5d9;position:sticky;top:0;z-index:5}
+nav{max-width:1120px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:23px;font-weight:800;color:var(--wine)}.brand small{display:block;font-size:11px;color:var(--muted);font-weight:500}
+nav a{color:var(--ink);text-decoration:none;margin-left:17px;font-size:14px}
+.btn{background:var(--wine);color:white!important;border:0;border-radius:9px;padding:11px 17px;text-decoration:none;display:inline-block;cursor:pointer;font-weight:650}
+.btn.alt{background:white;color:var(--wine)!important;border:1px solid var(--wine)}
+.hero{background:linear-gradient(120deg,#fff5e9,#f8e7ec);padding:65px 20px}
+.wrap{max-width:1120px;margin:auto}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.25;color:var(--wine);margin:0 0 15px}
+p{line-height:1.7}.lead{font-size:18px;color:#594c52}.hero-card,.panel,.profile,.plan{background:white;border:1px solid #f0e6e8;border-radius:16px;padding:22px;box-shadow:0 8px 28px #51233a0d}
+.hero-card{text-align:center}.symbol{font-size:72px}.hero-card h3{color:var(--wine)}
+section{padding:48px 20px}.section-title{text-align:center;color:var(--wine);font-size:30px;margin:0 0 10px}.sub{text-align:center;color:var(--muted);margin:0 auto 28px}
+.features,.plans,.profiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{padding:20px;background:var(--cream);border-radius:13px}.feature b{color:var(--wine);font-size:18px}
+.searchbox{max-width:900px;margin:auto;background:var(--cream);padding:22px;border-radius:16px}
+form .fields{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+label{display:block;font-size:13px;font-weight:650;margin-bottom:6px}input,select,textarea{width:100%;padding:12px;border:1px solid #d9cbd0;border-radius:8px;background:white;font:inherit}
+.form-actions{margin-top:15px;display:flex;gap:10px;flex-wrap:wrap}
+.profile{text-align:center}.avatar{width:76px;height:76px;border-radius:50%;background:#f5e4e9;display:grid;place-items:center;font-size:35px;margin:auto}
+.profile h3{color:var(--wine);margin-bottom:4px}.tag{font-size:12px;color:#6e5c64;background:#f8eef1;padding:5px 9px;border-radius:20px;display:inline-block}
+.plans .plan{text-align:center}.price{font-size:30px;color:var(--wine);font-weight:800}.plan ul{text-align:left;line-height:2}
+footer{background:#38232d;color:#f8edf1;padding:30px 20px;text-align:center}footer a{color:#f8d99d}
+.note{font-size:12px;color:var(--muted)}.success{display:none;background:#eaf7ed;padding:12px;border-radius:8px;color:#205c2c;margin-top:12px}
+@media(max-width:760px){nav{flex-wrap:wrap}nav .links{width:100%;display:flex;justify-content:space-between}nav a{margin:0;font-size:12px}.hero-grid,.features,.plans,.profiles{grid-template-columns:1fr}.hero{padding:42px 18px}form .fields{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){form .fields{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<header>
-<h1>🌸 இனைய மலர் 🌸</h1>
-<h2 style="color:white">INAIYA MALAR MATRIMONY</h2>
-<p>இல்லற வாழ்வின் இனிய தொடக்கம்</p>
-<p>தமிழ்நாடு முழுவதும் திருமண தகவல் மையம்</p>
-</header>
-
-<nav>
-<a href="#home">முகப்பு</a>
-<a href="#about">எங்களைப் பற்றி</a>
-<a href="#register">பதிவு</a>
-<a href="#contact">தொடர்பு</a>
-</nav>
-
-<div class="hero" id="home">
-<h2>உங்கள் வாழ்க்கைத் துணையைத் தேடுங்கள்!</h2>
-<p>அனைத்து சமூகத்தினருக்கும் ஒரே நம்பகமான திருமண தகவல் மையம்.</p>
-<p>தமிழ் | English</p>
-<a href="#register"><button>இலவசமாகப் பதிவு செய்யுங்கள்</button></a>
-</div>
-
-<section id="about">
-<h2>எங்களைப் பற்றி</h2>
-<div class="card">
-<p>இனைய மலர் திருமண தகவல் மையம், தமிழ்நாடு முழுவதும் அனைத்து சமூகத்தினருக்கும் திருமண வரன் தேடுவதற்கான ஒரு தளமாகும்.</p>
-<p>உங்கள் குடும்பத்தின் விருப்பத்திற்கேற்ப வாழ்க்கைத் துணையைத் தேர்வு செய்ய உதவுவதே எங்கள் நோக்கம்.</p>
-</div>
-</section>
-
-<section>
-<h2>எங்களின் சேவைகள்</h2>
-<div class="card">
-<h3>🌸 இலவச உறுப்பினர் பதிவு</h3>
-<p>அடிப்படை விவரங்களுடன் இலவசமாகப் பதிவு செய்யலாம்.</p>
-</div>
-<div class="card">
-<h3>🌸 பிரீமியம் உறுப்பினர்</h3>
-<p>கட்டண உறுப்பினர்களுக்குக் கூடுதல் வரன் தேடல் மற்றும் தொடர்பு வசதிகள்.</p>
-</div>
-<div class="card">
-<h3>🌸 அனைத்து சமூகத்தினரும்</h3>
-<p>தமிழ்நாடு முழுவதும் அனைத்து சமூகத்தினருக்கும் வரவேற்பு.</p>
-</div>
-</section>
-
-<section id="register">
-<h2>திருமணப் பதிவு</h2>
-<div class="card">
-<form onsubmit="alert('நன்றி! இது மாதிரி பதிவு மட்டுமே. நிர்வாகத் தொடர்பு வசதி விரைவில் இணைக்கப்படும்.');return false;">
-<label>பெயர்</label>
-<input type="text" placeholder="உங்கள் பெயர்" required>
-
-<label>பாலினம்</label>
-<select required>
-<option value="">தேர்வு செய்யவும்</option>
-<option>ஆண்</option>
-<option>பெண்</option>
-</select>
-
-<label>வயது</label>
-<input type="number" placeholder="வயது" min="18" required>
-
-<label>மதம்</label>
-<select>
-<option>தேர்வு செய்யவும்</option>
-<option>இந்து</option>
-<option>கிறிஸ்தவர்</option>
-<option>முஸ்லிம்</option>
-<option>மற்றவை</option>
-</select>
-
-<label>சமூகம்</label>
-<input type="text" placeholder="சமூகம்">
-
-<label>மாவட்டம்</label>
-<input type="text" placeholder="மாவட்டம்">
-
-<label>கல்வித்தகுதி</label>
-<input type="text" placeholder="கல்வி">
-
-<label>தொழில்</label>
-<input type="text" placeholder="தொழில்">
-
-<label>தொடர்பு எண்</label>
-<input type="tel" placeholder="தொலைபேசி எண்" required>
-
-<button type="submit">பதிவு செய்யவும்</button>
-</form>
-</div>
-<p style="text-align:center;color:#a51c54">குறிப்பு: இது ஆரம்பகட்ட மாதிரி பதிவு மட்டுமே. விவரங்கள் இணையத்தில் சேமிக்கப்படாது.</p>
-</section>
-
-<section id="contact">
-<h2>தொடர்புக்கு</h2>
-<div class="card" style="text-align:center">
-<p>🌸 INAIYA MALAR MATRIMONY 🌸</p>
-<p>தமிழ்நாடு முழுவதும் சேவை</p>
-<p>தொலைபேசி: விரைவில் அறிவிக்கப்படும்</p>
-</div>
-</section>
-
-<footer>
-<p>© 2026 INAIYA MALAR MATRIMONY</p>
-<p>இல்லற வாழ்வின் இனிய தொடக்கம்</p>
-</footer>
-
-</body>
-</html>
+<header><nav><div class="brand">இணைமலர் <small>திருமண தகவல் மையம் | INAI MALAR MATRIMONY</small></div>
+<div class="links"><a href="#about">எங்களைப் பற்றி</a><a href="#search">வரன்கள்</a><a href="#plans">கட்டணத் திட்டம்</a><a class="btn" href="#register">பதிவு செய்ய</a></div></nav></header>
+<main>
+<div class="hero"><div class="wrap hero-grid"><div><h1>உங்கள் வாழ்க்கைத் துணையை<br>நம்பிக்கையுடன் தேடுங்கள்</h1><p class="lead">தமிழ்நாடு முழுவதும் அனைத்து சமூகத்தினருக்கும் ஏற்ற திருமணத் தகவல் மையம். உங்கள் குடும்பத்தின் விருப்பத்திற்கேற்ற வரனை எளிதாகத் தேடுங்கள்.</p><a class="btn" href="#register">இலவசமாகப் பதிவு செய்யுங்கள்</a> <a class="btn alt" href="#search">வரன்களைப் பார்க்க</a></div>
+<div class="hero-card"><div class="symbol">💐</div><h3>இணையும் இதயங்கள்<br>இனிய இல்லறம்</h3><p>தமிழ் | English<br>Free Registration · Premium Membership</p></div></div></div>
+<section id="about"><div class="wrap"><h2 class="section-title">ஏன் இணைமலர்?</h2><p class="sub">எளிமையான தேடல் • தனியுரிமைக்கு முக்கியத்துவம் • குடும்ப நட்பு அணுகுமுறை</p><div class="features">
+<div class="feature">💍 <b>அனைத்து சமூகங்களும்</b><p>சாதி, மதம், மொழி உள்ளிட்ட விருப்பங்களின் அடிப்படையில் தேடலாம்.</p></div>
+<div class="feature">🔎 <b>எளிய தேடல்</b><p>வயது, மாவட்டம், கல்வி, தொழில் போன்ற விவரங்களால் வடிகட்டலாம்.</p></div>
+<div class="feature">🔒 <b>தனியுரிமை</b><p>தொடர்பு விவரங்களை கட்டுப்பாட்டுடன் பகிரும் வகையில் வடிவமைக்கப்பட்டுள்ளது.</p></div></div></div></section>
+<section id="search" style="background:#fffaf6"><div class="wrap"><h2 class="section-title">வரன் தேடல்</h2><p class="sub">உங்கள் விருப்பத்திற்கு ஏற்ற விவரங்களைத் தேர்வு செய்யுங்கள்</p>
+<div class="searchbox"><form id="searchForm"><div class="fields">
+<div><label>தேடுவது</label><select><option>மணமகன்</option><option>மணமகள்</option></select></div>
+<div><label>மாவட்டம்</label><select><option>அனைத்து மாவட்டங்கள்</option><option>கடலூர்</option><option>சென்னை</option><option>சேலம்</option><option>திருச்சி</option><option>மதுரை</option><option>கோயம்புத்தூர்</option></select></div>
+<div><label>சமூகம்</label><input placeholder="சமூகம் (விருப்பம்)"></div>
+<div><label>குறைந்த வயது</label><input type="number" placeholder="18"></div><div><label>அதிக வயது</label><input type="number" placeholder="35"></div>
+<div><label>கல்வி</label><input placeholder="உதா: பட்டப்படிப்பு"></div></div><div class="form-actions"><button class="btn" type="button" onclick="alert('இது மாதிரி வடிவமைப்பு. உண்மையான வரன் தரவுத்தளம் இணைக்கப்படவில்லை.')">தேடுங்கள்</button></div></form></div>
+</div></section>
+<section><div class="wrap"><h2 class="section-title">மாதிரி வரன் சுயவிவரங்கள்</h2><p class="sub">இவை விளக்கத்திற்கான மாதிரி அட்டைகள்; உண்மையான நபர்களின் விவரங்கள் அல்ல.</p><div class="profiles">
+<div class="profile"><div class="avatar">👨</div><h3>மாதிரி சுயவிவரம் 001</h3><p>வயது: 29 · உயரம்: 170 செ.மீ.</p><span class="tag">பொறியியல் · சென்னை</span></div>
+<div class="profile"><div class="avatar">👩</div><h3>மாதிரி சுயவிவரம் 002</h3><p>வயது: 26 · உயரம்: 160 செ.மீ.</p><span class="tag">முதுநிலை · கடலூர்</span></div>
+<div class="profile"><div class="avatar">👨</div><h3>மாதிரி சுயவிவரம் 003</h3><p>வயது: 31 · உயரம்: 175 செ.மீ.</p><span class="tag">தொழில் · கோயம்புத்தூர்</span></div>
+</div></div></section>
+<section id="plans" style="background:#fffaf6"><div class="wrap"><h2 class="section-title">உறுப்பினர் திட்டங்கள்</h2><p class="sub">தொடக்க விலை மற்றும் சேவைகளை நிர்வாகம் இறுதி செய்யலாம்.</p><div class="plans">
+<div class="plan"><h3>இலவச பதிவு</h3><div class="price">₹0</div><ul><li>அடிப்படை சுயவிவரம்</li><li>வரன் தேடல்</li><li>கட்டுப்படுத்தப்பட்ட விவரங்கள்</li></ul><a class="btn alt" href="#register">பதிவு</a></div>
+<div class="plan"><h3>பிரீமியம்</h3><div class="price">₹999</div><p>3 மாதங்கள் · மாதிரி விலை</p><ul><li>விரிவான சுயவிவரங்கள்</li><li>தொடர்பு கோரிக்கை</li><li>முன்னுரிமை ஆதரவு</li></ul><a class="btn" href="#register">தேர்வு செய்க</a></div>
+<div class="plan"><h3>பிரீமியம் பிளஸ்</h3><div class="price">₹1,999</div><p>6 மாதங்கள் · மாதிரி விலை</p><ul><li>பிரீமியம் அம்சங்கள்</li><li>அதிக தொடர்பு கோரிக்கைகள்</li><li>சிறப்பு உதவி</li></ul><a class="btn" href="#register">தேர்வு செய்க</a></div>
+</div></div></section>
+<section id="register"><div class="wrap"><h2 class="section-title">உங்கள் விவரங்களைப் பதிவு செய்யுங்கள்</h2><p class="sub">இது தற்போது மாதிரி பதிவு படிவம். சமர்ப்பித்தால் உங்கள் சாதனத்தில் உறுதிப்படுத்தல் மட்டும் காட்டப்படும்.</p>
+<div class="searchbox"><form id="regForm"><div class="fields">
+<div><label>பெயர் *</label><input required placeholder="முழுப் பெயர்"></div><div><label>மின்னஞ்சல்</label><input type="email" placeholder="name@example.com"></div><div><label>கைபேசி எண் *</label><input required type="tel" pattern="[0-9]{10}" placeholder="10 இலக்க எண்"></div>
+<div><label>பாலினம்</label><select><option>தேர்வு செய்க</option><option>மணமகன்</option><option>மணமகள்</option></select></div><div><label>பிறந்த ஆண்டு</label><input type="number" min="1940" max="2010" placeholder="1997"></div><div><label>மாவட்டம்</label><input placeholder="உங்கள் மாவட்டம்"></div>
+<div><label>சமூகம்</label><input placeholder="விருப்பப்படி"></div><div><label>கல்வி</label><input placeholder="கல்வித் தகுதி"></div><div><label>தொழில்</label><input placeholder="தொழில்"></div></div>
+<div class="form-actions"><button class="btn" type="submit">பதிவைச் சமர்ப்பிக்க</button></div><div class="success" id="success">நன்றி! இது மாதிரி இணையதளம் மட்டுமே. உங்கள் பதிவு சேமிக்கப்படவில்லை.</div></form></div></div></section>
+</main>
+<footer><div class="wrap"><b>இணைமலர் திருமண தகவல் மையம்</b><p>தமிழ்நாடு முழுவதும் · தமிழ் & English</p><p class="note" style="color:#e3cfd7">தனியுரிமைக் கொள்கை · விதிமுறைகள் · தொடர்புக்கு: நிர்வாகம் விவரங்களைச் சேர்க்க வேண்டும்.</p><small>© 2026 Inai Malar Matrimony. All rights reserved.</small></div></footer>
+<script>
+document.getElementById('regForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('success').style.display='block';});
+</script>
+</body></html>
